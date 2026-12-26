@@ -3,6 +3,7 @@
 ![License](https://img.shields.io/github/license/csa7mdm/performance-poc)
 [![.NET CI](https://github.com/csa7mdm/performance-poc/actions/workflows/ci.yml/badge.svg)](https://github.com/csa7mdm/performance-poc/actions/workflows/ci.yml)
 ![AI Powered](https://img.shields.io/badge/AI-Gemini%203-blueviolet)
+[![GitHub Stars](https://img.shields.io/github/stars/csa7mdm/performance-poc?style=social)](https://github.com/csa7mdm/performance-poc/stargazers)
 
 This project is a Proof of Concept (POC) designed to benchmark and compare the performance of using **PostgreSQL** (as a queue via a table) versus **RabbitMQ** (a native message broker) for high-throughput producer-consumer workloads.
 
@@ -157,3 +158,10 @@ This repository serves as a demonstration of **Agentic AI capabilities** in soft
 
 _Created by [Ahmed Mustafa/csa7mdm] with the assistance of Antigravity._
 
+## Related Projects
+
+Part of the broader .NET & AI tooling portfolio by [csa7mdm](https://github.com/csa7mdm):
+
+- [DotNetDevMCP](https://github.com/csa7mdm/DotNetDevMCP): Roslyn & MSBuild MCP server for AI coding agents
+- [mizan](https://github.com/csa7mdm/mizan): Local-first multi-agent coding control plane
+- [a2a-gateway](https://github.com/csa7mdm/a2a-gateway): Rust A2A v1.0 and MCP 2.0 edge gateway
